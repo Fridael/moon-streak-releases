@@ -1,4 +1,4 @@
-# Moon Streak EA (XAUUSD M15 - MT4 & MT5)
+﻿# Moon Streak EA (XAUUSD M15 - MT4 & MT5)
 
 **Moon Streak** by **DensFridel** is an automated **XAUUSD (Gold) M15** Expert Advisor for **MetaTrader 4** and **MetaTrader 5**, powered by a **Data-Grounded AI** quantitative cloud engine.
 
@@ -10,7 +10,7 @@ Unlike gimmick bots or recycled chart indicators, every 15-minute cycle is groun
 
 Download the latest verified compiled binaries directly from the official Releases page:
 
-- **Latest Release (MT4 & MT5):** [Download Latest Release](https://github.com/Fridael/moonlight-quant-releases/releases/latest)
+- **Latest Release (MT4 & MT5):** [Download Latest Release](https://github.com/Fridael/moon-streak-releases/releases/latest)
   - `MoonStreak.ex5` - For **MetaTrader 5**
   - `MoonStreak.ex4` - For **MetaTrader 4**
 
