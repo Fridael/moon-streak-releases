@@ -1,6 +1,6 @@
-# Moonlight Quant EA (XAUUSD M15 - MT4 & MT5)
+# Moon Streak EA (XAUUSD M15 - MT4 & MT5)
 
-**Moonlight Quant** by **DensFridel** is an automated **XAUUSD (Gold) M15** Expert Advisor for **MetaTrader 4** and **MetaTrader 5**, powered by a **Data-Grounded AI** quantitative cloud engine.
+**Moon Streak** by **DensFridel** is an automated **XAUUSD (Gold) M15** Expert Advisor for **MetaTrader 4** and **MetaTrader 5**, powered by a **Data-Grounded AI** quantitative cloud engine.
 
 Unlike gimmick bots or recycled chart indicators, every 15-minute cycle is grounded in real-time multi-factor institutional telemetry: **Market Structure**, **Liquidity Flow**, **Order Absorption**, **Macro Alignment**, and an automated **Event & Volatility Guard**.
 
@@ -11,8 +11,8 @@ Unlike gimmick bots or recycled chart indicators, every 15-minute cycle is groun
 Download the latest verified compiled binaries directly from the official Releases page:
 
 - **Latest Release (MT4 & MT5):** [Download Latest Release](https://github.com/Fridael/moonlight-quant-releases/releases/latest)
-  - `MoonlightQuantCockpit.ex5` - For **MetaTrader 5**
-  - `MoonlightQuantCockpit.ex4` - For **MetaTrader 4**
+  - `MoonStreak.ex5` - For **MetaTrader 5**
+  - `MoonStreak.ex4` - For **MetaTrader 4**
 
 > **Distribution Notice:** This public repository distributes official compiled `.ex4` and `.ex5` binaries only.
 
@@ -22,8 +22,8 @@ Download the latest verified compiled binaries directly from the official Releas
 
 1. **Copy the EA Binary**
    - Open MetaTrader -> `File` -> `Open Data Folder`.
-   - For **MT5**: place `MoonlightQuantCockpit.ex5` into `MQL5/Experts/`.
-   - For **MT4**: place `MoonlightQuantCockpit.ex4` into `MQL4/Experts/`.
+   - For **MT5**: place `MoonStreak.ex5` into `MQL5/Experts/`.
+   - For **MT4**: place `MoonStreak.ex4` into `MQL4/Experts/`.
 2. **Allow WebRequest (Required)**
    - Open `Tools` -> `Options` -> `Expert Advisors`.
    - Check **`Allow Algorithmic Trading`** (MT5) or **`Allow automated trading`** (MT4).
@@ -34,7 +34,7 @@ Download the latest verified compiled binaries directly from the official Releas
    - Click **OK**, then **RESTART MetaTrader (Close & Reopen Terminal)** so the URL permission takes effect.
 3. **Attach to Chart**
    - Open an **`XAUUSD`** chart on the **`M15`** timeframe.
-   - Drag and drop **MoonlightQuantCockpit** onto the chart.
+   - Drag and drop **MoonStreak** onto the chart.
 4. **Zero-Input Account Activation**
    - No license key input is required. Send your **MT4/MT5 Trading Account Number** to **DensFridel Admin** via [Telegram (@DensFridel)](https://t.me/DensFridel) for instant activation.
 
@@ -48,7 +48,7 @@ Download the latest verified compiled binaries directly from the official Releas
 | **Standard Account Capital** | `$500` | `$1,000+` |
 | **Cent Account Capital** | `$10` | `$20 - $50` |
 | **Account Leverage** | `1:200` | `1:500` |
-| **Execution Mode** | Automated (`>= 75%` Confluence) | Dynamic Risk Lot + Auto BEP & Trailing |
+| **Execution Mode** | Automated (`>= 70%` Confluence) | Dynamic Risk Lot + Auto BEP & Trailing |
 
 ---
 
