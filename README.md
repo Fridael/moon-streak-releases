@@ -52,23 +52,22 @@ Download the latest verified compiled binaries directly from the official Releas
 
 ---
 
-## Pricing (Pure USD)
+## Plans & License Activation
 
-| Plan | Price (USD) | Benefits |
-|---|---|---|
-| **1 Month** | **$29** | Full MT4 & MT5 Access, Real-Time M15 Cloud Sync, 3-Language UI (`EN / ID / MY`) |
-| **3 Months** | **$75** | Full MT4 & MT5 Access, Real-Time M15 Cloud Sync, Priority Support |
-| **6 Months** | **$135** | Full MT4 & MT5 Access, Real-Time M15 Cloud Sync, Priority Support |
-| **Lifetime** | **$299** | Lifetime Access + **Free 1-Month VPS** + All Future Updates |
+For official subscription plans, trial availability, and account license activation, please visit the official website or reach out via our official support channels:
+
+- **Official Website (Plans & Details):** https://densfridel.com
+- **Telegram (Admin & Activation):** [@DensFridel](https://t.me/DensFridel)
+- **Discord Community:** [Join DensFridel Discord](https://discord.com/invite/UEVCqGXnk5)
 
 ---
 
-## Official Channels & Support
+## Official Channels & Status
 
 - **Website:** https://densfridel.com
 - **Live Gateway Status:** https://api.densfridel.com
-- **Telegram (Admin & Support):** [@DensFridel](https://t.me/DensFridel)
-- **Discord Community:** [Join DensFridel Discord](https://discord.com/invite/UEVCqGXnk5)
+- **Telegram:** [@DensFridel](https://t.me/DensFridel)
+- **Discord Server:** [Join DensFridel Discord](https://discord.com/invite/UEVCqGXnk5)
 - **TikTok:** [@densfridel](https://www.tiktok.com/@densfridel)
 - **Instagram:** [@DensFridel](https://www.instagram.com/DensFridel)
 
